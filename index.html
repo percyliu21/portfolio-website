@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A robotics engineering portfolio featuring autonomy, manipulation, and perception projects.">
+  <title>Robotics Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#about">Robotics Portfolio</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="button theme-toggle" id="theme-toggle" type="button" aria-pressed="false" hidden>Dark mode</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about" class="hero" aria-labelledby="about-heading">
+      <div>
+        <p class="eyebrow">About Me</p>
+        <h1 id="about-heading">Robotics<br>Engineer<span>.</span></h1>
+        <p class="intro">I’m interested in how robots sense their surroundings, plan their next move, and put that plan into motion.</p>
+        <a class="button primary" href="#projects">Explore projects</a>
+      </div>
+      <div class="blueprint" aria-hidden="true">
+        <div class="rover">
+          <div class="chassis"><i></i><b></b></div>
+          <div class="wheel front-left"></div>
+          <div class="wheel front-right"></div>
+          <div class="wheel rear-left"></div>
+          <div class="wheel rear-right"></div>
+        </div>
+      </div>
+    </section>
+    <section id="education" aria-labelledby="education-heading">
+      <div class="section-heading">
+        <h2 id="education-heading">Education</h2>
+      </div>
+      <article>
+        <h3>B.S. in Robotics Engineering</h3>
+        <p>Example University &middot; Graduated in <time datetime="2024">2024</time></p>
+      </article>
+    </section>
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <p>Sample projects in autonomy, manipulation, and perception.</p>
+      </div>
+      <div class="project-grid">
+        <article>
+          <p class="eyebrow">Autonomy</p>
+          <h3>Indoor Mapping Rover</h3>
+          <p>A mobile robot concept that uses lidar to map indoor spaces and plan routes around obstacles.</p>
+        </article>
+        <article>
+          <p class="eyebrow">Manipulation</p>
+          <h3>Pick-and-Place Arm</h3>
+          <p>A tabletop arm concept that uses inverse kinematics to move objects between workstations.</p>
+        </article>
+        <article>
+          <p class="eyebrow">Perception</p>
+          <h3>Depth Camera Tracking</h3>
+          <p>A vision pipeline concept that estimates where objects are in 3D and tracks their motion across frames.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <div>
+        <h2 id="contact-heading">Contact</h2>
+        <p>Have a robotics project in mind? Get in touch.</p>
+      </div>
+      <div class="contact-actions">
+        <a id="contact-email" href="mailto:hello@example.com">hello@example.com</a>
+        <button class="button secondary" id="copy-email" type="button" hidden>Copy email</button>
+        <span class="copy-status" id="copy-status" role="status"></span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
